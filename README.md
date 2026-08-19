@@ -475,11 +475,11 @@ FF3 captures almost all of the improvement in explanatory power beyond CAPM. FF5
 
 ### Residual Risk
 
-| Model | Mean Resid. Vol | Median Resid. Vol |
-|---|---:|---:|
-| CAPM | 2.94% | — |
-| FF3 | 1.66% | — |
-| FF5 | **1.60%** | — |
+| Model | Mean Residual Volatility |
+|---|---:|
+| CAPM | 2.94% |
+| FF3 | 1.66% |
+| FF5 | **1.60%** |
 
 ![Pairwise residual-volatility comparisons](figures/07_2_pairwise_residual_volatility_comparisons.png)
 
